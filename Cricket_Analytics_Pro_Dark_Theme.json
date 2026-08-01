@@ -1,0 +1,65 @@
+{
+  "name": "Cricket Analytics Pro Dark",
+  "foreground": "#F8FAFC",
+  "background": "#0B1120",
+  "dataColors": [
+    "#00D4B3",
+    "#FFC72C",
+    "#3B82F6",
+    "#F97316",
+    "#22C55E",
+    "#EF4444",
+    "#A855F7",
+    "#06B6D4"
+  ],
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "Poppins",
+            "fontSize": 16,
+            "color": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#172033"
+              }
+            },
+            "transparency": 10
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#00D4B3"
+              }
+            },
+            "radius": 12
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            },
+            "fontSize": 11
+          }
+        ]
+      }
+    }
+  }
+}
